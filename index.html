@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For My Love 🌷</title>
+<style>
+* {box-sizing:border-box}
+body {
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  font-family:Georgia,serif;
+  background:
+  linear-gradient(#fff0e6aa,#fce3e8aa),
+  url("https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=85");
+  background-size:cover;
+  background-position:center;
+}
+.card {
+  background:#fff8edeb;
+  border:4px double #c78c91;
+  border-radius:20px;
+  padding:35px 18px;
+  width:100%;
+  max-width:390px;
+  text-align:center;
+  color:#78444d;
+  box-shadow:0 8px 30px #75404b33;
+}
+h1 {color:#b75d72}
+h2 {font-size:23px}
+.message {
+  font-size:21px;
+  line-height:1.8;
+  margin:25px 0;
+}
+button {
+  padding:13px 25px;
+  border:0;
+  border-radius:25px;
+  font-size:17px;
+  margin:8px;
+}
+#yes {background:#c45b78;color:white}
+#no {background:#e5d8d5;color:#75444b}
+#answer {
+  color:#b34d70;
+  line-height:1.7;
+  margin-top:20px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>🌷 To My Love 🌷</h1>
+
+<h2>အမခန့်ရွှေဇင် ❤️</h2>
+
+<div class="message">
+အမ သားနဲ့ပဲ<br>
+အမြဲပျော်ပျော်နေမယ်မလားဟင် 🥺💕
+</div>
+
+<p>Promise me? ♡</p>
+
+<button id="yes" onclick="love()">
+YES ❤️
+</button>
+
+<button id="no" onclick="move()">
+NO 🥺
+</button>
+
+<h2 id="answer"></h2>
+
+<p>Forever with you 🌷</p>
+</div>
+
+<script>
+function love(){
+document.getElementById("answer").innerHTML =
+"Yayyy! ❤️🥹<br>သားလည်း အမကို အမြဲပျော်အောင်ထားမယ်နော် 🌷💕";
+}
+function move(){
+let b=document.getElementById("no");
+b.style.position="fixed";
+b.style.left=Math.random()*65+"%";
+b.style.top=Math.random()*75+"%";
+}
+</script>
+</body>
+</html>
