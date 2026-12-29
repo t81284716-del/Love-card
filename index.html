@@ -84,7 +84,21 @@ NO 🥺
 <script>
 function love(){
 document.getElementById("answer").innerHTML =
-"Yayyy! ❤️🥹<br>သားလည်း အမကို အမြဲပျော်အောင်ထားမယ်နော် 🌷💕";
+"Yayyy!let count = 0;
+
+function love(){
+const messages = [
+"အမ သားနဲ့စကားပြောရတာ ပျော်တယ်မလားဟင် 🥺💕",
+"အမနဲ့စကားပြောရတဲ့အချိန်လေးတွေကို သားသဘောကျတယ် ❤️",
+"အမ ပြုံးနေတာလေးကိုပဲ အမြဲမြင်ချင်တာ 🌷",
+"သားနဲ့အမြဲတမ်း စကားပြောပေးနော် 🥹💗",
+"အမက သားအတွက် အရမ်းအရေးကြီးတဲ့သူလေးပါ ❤️"
+];
+
+document.getElementById("answer").innerHTML =
+messages[count % messages.length];
+
+count++;
 }
 function move(){
 let b=document.getElementById("no");
